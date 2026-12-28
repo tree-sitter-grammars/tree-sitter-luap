@@ -1,0 +1,45 @@
+{
+  "$schema": "https://tree-sitter.github.io/tree-sitter/assets/schemas/config.schema.json",
+  "grammars": [
+    {
+      "name": "luap",
+      "camelcase": "LuaP",
+      "title": "Lua Patterns",
+      "scope": "source.luap",
+      "file-types": [
+        "luap"
+      ],
+      "highlights": "queries/highlights.scm",
+      "injection-regex": "^luap$",
+      "class-name": "TreeSitterLuaP"
+    }
+  ],
+  "metadata": {
+    "version": "1.0.0",
+    "license": "MIT",
+    "description": "Lua Patterns grammar for tree-sitter",
+    "authors": [
+      {
+        "name": "Vhyrro",
+        "email": "vhyrro@gmail.com"
+      },
+      {
+        "name": "Amaan Qureshi",
+        "email": "amaanq12@gmail.com"
+      }
+    ],
+    "links": {
+      "repository": "https://github.com/tree-sitter-grammars/tree-sitter-luap"
+    }
+  },
+  "bindings": {
+    "c": true,
+    "go": true,
+    "java": false,
+    "node": true,
+    "python": true,
+    "rust": true,
+    "swift": true,
+    "zig": false
+  }
+}
