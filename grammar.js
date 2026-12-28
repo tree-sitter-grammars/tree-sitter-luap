@@ -6,13 +6,10 @@
  * @see {@link https://www.lua.org/pil/20.2.html|official syntax spec}
  */
 
-/* eslint-disable arrow-parens */
-/* eslint-disable camelcase */
-/* eslint-disable-next-line spaced-comment */
 /// <reference types="tree-sitter-cli/dsl" />
 // @ts-check
 
-module.exports = grammar({
+export default grammar({
   name: 'luap',
 
   inline: $ => [
