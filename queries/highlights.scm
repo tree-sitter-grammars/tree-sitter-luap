@@ -1,6 +1,5 @@
 ; adapted from https://github.com/vhyrro/tree-sitter-luap
-
-(".") @character
+"." @character
 
 [
   (anchor_begin)
@@ -8,8 +7,10 @@
 ] @string.escape
 
 [
-  "[" "]"
-  "(" ")"
+  "["
+  "]"
+  "("
+  ")"
 ] @punctuation.bracket
 
 [
